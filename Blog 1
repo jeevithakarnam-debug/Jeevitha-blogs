@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What Doing Both Client Communication and Quality Taught Me</title>
+<meta name="description" content="Lessons from handling client communication and quality checks as one person: clear requirements, honest updates and realistic deadlines.">
+<style>
+  :root {
+    --bg: #f7f8fa;
+    --ink: #1d232b;
+    --muted: #5b6672;
+    --rule: #d9dee5;
+    --accent: #2a4d8f;
+    --note: #e9eef7;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #14181d;
+      --ink: #e6e9ee;
+      --muted: #9aa4b0;
+      --rule: #2a323b;
+      --accent: #8fb0ee;
+      --note: #1c2430;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.125rem;
+    line-height: 1.75;
+  }
+  main {
+    max-width: 40rem;
+    margin: 0 auto;
+    padding: 4rem 1.25rem 5rem;
+  }
+  h1, h2 {
+    font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+    line-height: 1.2;
+    letter-spacing: -0.01em;
+  }
+  h1 {
+    font-size: clamp(2rem, 6vw, 2.75rem);
+    margin: 0 0 1.25rem;
+  }
+  h2 {
+    font-size: 1.35rem;
+    margin: 3rem 0 0.5rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--rule);
+  }
+  p { margin: 0 0 1.25rem; }
+  .lede { color: var(--muted); }
+  ul {
+    margin: 0 0 1.25rem;
+    padding: 0;
+    list-style: none;
+  }
+  li {
+    padding: 0.75rem 1rem;
+    margin-bottom: 0.5rem;
+    background: var(--note);
+    border-left: 3px solid var(--accent);
+  }
+  li strong { color: var(--accent); }
+  footer {
+    margin-top: 3.5rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--rule);
+    color: var(--muted);
+    font-size: 0.95rem;
+  }
+  a { color: var(--accent); }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+</style>
+</head>
+<body>
+<main>
+  <article>
+    <h1>What Doing Both Client Communication and Quality Taught Me</h1>
+
+    <p class="lede">A project can have good skills, clear processes and all the right tools. But when the person talking to the client is not the same person checking the work, details get lost. In my case, I did both, and that brought its own lessons.</p>
+
+    <p>Handling client communication and quality alone brings a particular challenge: staying close enough to the work to check it properly, while staying open enough to the client to hear what they really want.</p>
+
+    <p>Here are the key lessons that shaped my approach.</p>
+
+    <h2>Wearing two hats</h2>
+    <p>When I talk to the client, I’m thinking about what they need. When I review the work, I’m thinking about whether it meets that need. These are two different mindsets, and I had to learn to switch between them on purpose.</p>
+    <p>I began treating them as separate steps: first listen and confirm, then build, then review as if I were seeing the work for the first time.</p>
+
+    <h2>Making requirements clear before work starts</h2>
+    <p>Because I would also be checking the work, vague requirements hurt me twice. A request like “make it better” left me guessing while building and guessing again while reviewing.</p>
+    <p>Before starting, I now write down what the finished work should look like: the format, the deadline and the must-have items. That list becomes both my brief and my quality checklist.</p>
+
+    <h2>Checking my own work</h2>
+    <p>Reviewing your own work is difficult because you already know what you meant. I miss mistakes that a fresh pair of eyes would catch.</p>
+    <p>These habits helped:</p>
+    <ul>
+      <li><strong>Time gap:</strong> I leave some time between finishing and reviewing.</li>
+      <li><strong>Checklist:</strong> I check against the agreed points, not my memory.</li>
+      <li><strong>Client’s view:</strong> I read the work as the client would see it.</li>
+    </ul>
+
+    <h2>Not letting the client conversation slip</h2>
+    <p>When I’m busy with quality checks, client updates are the first thing I forget. Silence worries clients more than slow progress.</p>
+    <p>I started sending short updates that say what is done, what is next and whether anything is at risk. Asking early how often the client wants updates avoided both too many and too few.</p>
+
+    <h2>Being honest about problems</h2>
+    <p>When I find a mistake in my own work, it’s tempting to quietly fix it. But if it affects the deadline or the result, the client should hear it from me early.</p>
+    <p>A problem reported early is much easier to handle than one discovered on delivery day. Clients trust honesty more than a perfect record.</p>
+
+    <h2>Setting realistic expectations</h2>
+    <p>With one person doing everything, every promise affects both the communication and the quality time. Agreeing to a tight deadline often meant cutting the review, which led to errors.</p>
+    <p>Now I include review time when I give a deadline. Saying “Let me check and confirm” is better than promising something I can’t deliver well.</p>
+
+    <h2>Keeping a record</h2>
+    <p>Because there is no handover to another person, it’s easy to rely on memory. I now keep a short written note of each decision, change and approval. It protects both me and the client if something is remembered differently later.</p>
+
+    <h2>Making both roles work together</h2>
+    <p>Doing communication and quality together taught me that they are connected. Clear communication leads to better work, and careful checking makes communication more honest.</p>
+    <p>No single habit solves every difficulty. It’s how these habits work together that shapes the experience.</p>
+    <p>Handling both roles doesn’t mean doing everything faster. It means building a process that keeps the client informed and the work reliable.</p>
+  </article>
+
+  <footer>
+    <!-- Replace with your name and a link to your profile -->
+    Written by [Your name]
+  </footer>
+</main>
+</body>
+</html>
